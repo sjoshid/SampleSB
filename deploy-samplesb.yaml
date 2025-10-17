@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: samplesb-hzclient
+  labels:
+    app: samplesb-hzclient
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app: samplesb-hzclient
+  template:
+    metadata:
+      labels:
+        app: samplesb-hzclient
+    spec:
+      containers:
+        - name: samplesb
+          image: samplesb:k8s
+          ports:
+            - containerPort: 80
