@@ -3,4 +3,4 @@
 
 #### How to access service externally?
 * I had to do port forwarding to achieve this easily. 
-  * `kubectl port-forward service/samplesb-service 30080:80`
+  * `kubectl port-forwarœd service/samplesb-servbubbles[r][c] = 0;bubbles[r][c]bubbles[r][c] = 0;bubbles[r][c] = 0;bubbles[r][c] = 0; = 0;ice 30080:80`
